@@ -20,3 +20,12 @@ def handle_hello():
     }
 
     return jsonify(response_body), 200
+
+@api.route('/test', methods=['GET'])
+def handle_test():
+
+    response_body = {
+        "message": "test"
+    }
+
+    return jsonify(response_body), 200
